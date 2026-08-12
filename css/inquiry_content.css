@@ -1,0 +1,109 @@
+.visual_img {
+    background: url(../images/support_visual.png) no-repeat 50% / cover;
+}
+.inquiry_content_wrap {
+    padding: 75px 56px 130px;
+    box-sizing: border-box;
+    transition: .3s;
+}
+.content_box {
+    border-top: 2px solid #121214;
+    border-bottom: 1px solid #121214;
+    margin-top: 36px;
+}
+.con_title_box {
+    height: 60px;
+    line-height: 60px;
+    padding-left: 40px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    transition: .3s;
+}
+.icon_Q {
+    color: #004bad;
+}
+.con_title {
+    margin-left: 12px;
+}
+.con_date {
+    position: absolute;
+    right: 20px;
+    bottom: 50%;
+    transform: translateY(50%);
+}
+.inquiry_content,
+.reply_content {
+    padding: 36px 0 100px 68px;
+    border-top: 1px solid #dedede;
+    font-size: 16px;
+    font-weight: 500;
+}
+.reply_content {
+    background: #fafbfc;
+}
+.reply_icon {
+    display: inline-block;
+    background: url(../images/reply_icon.png) no-repeat 50% / cover;
+    width: 15px;
+    height: 13px;
+}
+.go_list {
+    display: block;
+    width: 214px;
+    height: 64px;
+    line-height: 64px;
+    background: #121214;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    margin: 50px auto 0;
+    transition: .3s;
+}
+
+
+@media screen and (max-width:1200px) {
+    .inquiry_content_wrap {
+        width: 90%;
+        padding: 38px 0 58px;
+    }
+    .content_box {
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width:600px) {
+    .content_box {
+        margin-top: 18px;
+    }
+    .con_title_box {
+        height: 72px;
+        padding-left: 7px;
+        font-size: 14px;
+        line-height: normal;
+        padding-top: 10px;
+    }
+    .con_title {
+        margin-left: 0;
+    }
+    .con_date {
+        font-size: 11px;
+        bottom: 17px;
+        transform: translateY(0);
+    }
+    .inquiry_content,
+    .reply_content {
+        padding: 24px 0 50px 22px;
+        font-size: 13px;
+    }
+    .go_list {
+        width: 190px;
+        height: 47px;
+        line-height: 47px;
+        font-size: 13px;
+        margin: 15px auto 0;
+    }
+}

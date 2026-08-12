@@ -1,0 +1,231 @@
+.visual_img {
+    background: url(../images/support_visual.png) no-repeat 50% / cover;
+}
+.inquiry_write_wrap {
+    padding: 75px 56px 130px;
+    box-sizing: border-box;
+}
+.dash_txt {
+    position: relative;
+}
+.inq_sub_title {
+    font-size: 16px;
+    font-weight: 500;
+    position: absolute;
+    right: 0;
+    top: 9px;
+}
+.write_box {
+    border-top: 2px solid #121214;
+    border-bottom: 1px solid #121214;
+    margin-top: 36px;
+}
+.write_list {
+    height: 60px;
+    display: flex;
+}
+.write_list ~ .write_list {
+    border-top: 1px solid #d9dadb;
+}
+.write_list.in_content {
+    height: 459px;
+}
+.list_name {
+    display: inline-block;
+    padding: 0 0 0 40px; 
+    font-size: 16px;
+    font-weight: 500;
+    width: 166px;
+    line-height: 60px;
+    background: #fafbfc;
+    box-sizing: border-box;
+}
+.write_input {
+    width: 328px;
+    height: 47px;
+    line-height: 47px;
+    border: 1px solid #dedede;
+    margin: 7px 9px;
+    box-sizing: border-box;
+    padding: 0 9px;
+    font-size: 16px; 
+}
+.write_input.phone_num {
+    width: 91px;
+    height: 45px;
+}
+.write_input.readonly {
+    background: #fafbfc;
+}
+.write_input:focus,
+.text_area:focus {
+    outline: none;
+    border: 1px solid #888889;
+}
+.write_input_box {
+    width: 100%;
+}
+.text_area {
+    resize: none;
+    height: 445px;
+    width: 98%;
+    height: 97%;
+    margin: 7px 9px;
+    box-sizing: border-box;
+    border: 1px solid #dedede;
+    padding: 15px 10px;
+    font-size: 16px;
+}
+.agree_terms {
+    margin: 30px 0 0 20px;
+    cursor: pointer;
+    width: 120px;
+}
+.chk_box {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #727272;
+    position: relative;
+    top: 4px;
+}
+.chk_box:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 4px;
+    background: url(../images/login_check.png) no-repeat 50% / cover;
+    width: 23px;
+    height: 18px;
+    display: none;
+}
+.agree_terms.show .chk_box:after {
+    display: block;
+}
+.agree_txt {
+    font-size: 18px;
+    margin-left: 10px;
+    font-weight: 500;
+}
+.announce {
+    font-size: 16px;
+    margin: 10px 0 0 20px;
+    line-height: 30px;
+}
+.btn_upload {
+    width: 217px;
+    height: 64px;
+    background: #121214;
+    color: #fff;
+    font-weight: 700;
+    display: block;
+    margin: 52px auto 0;
+    cursor: pointer;
+    font-size: 18px;
+    transition: .3s;
+}
+
+
+@media screen and (max-width:1200px) {
+    .inquiry_write_wrap {
+        width: 90%;
+        padding: 75px 0 130px;
+    }
+}
+
+@media screen and (max-width:900px) {
+    .inq_sub_title {
+        font-size: 12px;
+        top: 9px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .write_list {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0 10px;
+    }
+    .write_list ~ .write_list {
+        border-top: none;
+        padding-top: 0;
+    }
+    .list_name {
+        padding: 0 0 0 15px;
+        font-size: 14px;
+        line-height: normal;
+        width: 100%;
+        background: none;
+    }
+    .write_input_box {
+        width: 98%;
+        margin: 0 auto;
+    }
+    .write_input {
+        width: 100%;
+        height: 40px;
+        line-height: 40px;
+        margin: 7px 0;
+        font-size: 13px;
+        box-sizing: border-box;
+    }
+    .write_input.phone_num {
+        width: 31%;
+        height: 40px;
+    }
+    .write_list.in_content {
+        height: 282px;
+    }
+    .write_input_box {
+        height: 100%;
+    }
+    .text_area {
+        width: 100%;
+        height: 97%;
+        margin: 7px 0;
+        font-size: 13px;
+    }
+    .agree_terms {
+        margin: 15px 0 0 6px;
+    }
+    .chk_box {
+        width: 12px;
+        height: 12px;
+        top: 2px;
+    }
+    .chk_box:after {
+        width: 15px;
+        height: 12px;
+        bottom: 3px;
+    }
+    .agree_txt {
+        font-size: 12px;
+        margin-left: 4px;
+    }
+    .announce {
+        font-size: 11px;
+        line-height: 16px;
+        margin: 5px 0 0 9px;
+    }
+    .btn_upload {
+        width: 190px;
+        height: 47px;
+        margin: 20px auto 0;
+        font-size: 13px;
+    }
+
+}
+
+@media screen and (max-width:500px) {
+    .inquiry_write_wrap {
+        padding: 39px 0 58px;
+    }
+    .inq_sub_title {
+        right: auto;
+        left: 0;
+        top: 36px;
+    }
+    .write_box {
+        margin-top: 43px;
+    }
+}

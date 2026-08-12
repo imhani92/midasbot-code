@@ -1,0 +1,358 @@
+.login_wrap {
+    background: #fafbfc;
+    padding: 236px 0 131px;
+    transition: .3s;
+}
+.login_input_box {
+    width: 73%;
+}
+.login_title {
+    font-size: 38px;
+    font-weight: 600;
+    text-align: center;
+    transition: .3s;
+}
+.com_wid {
+    width: 434px;
+    margin: 0 auto;
+}
+.login_box2 {
+    margin-top: 32px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.login_input {
+    display: block;
+    width: 100%;
+    height: 47px;
+    border: 1px solid #dedede;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 0 21px;
+    box-sizing: border-box;
+    transition: .3s;
+}
+.login_input ~ .login_input {
+    margin-top: 8px;
+}
+.login_input:focus {
+    outline: none;
+    border: 1px solid #999999;
+}
+.login_btn {
+    width: 25%;
+    background: #121214;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 16px;
+}
+.choice_wrap {
+    width: 100%;
+    margin-top: 13px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    cursor: default;
+}
+.checkbox {
+    display: inline-block;
+    width: 19px;
+    height: 19px;
+    border: 1px solid #727272;
+    position: relative;
+    top: 4px;
+    margin-right: 3px;
+}
+.checkbox:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: -4px;
+    background: url(../images/login_check.png) no-repeat 50% / cover;
+    width: 23px;
+    height: 18px;
+    display: none;
+}
+.checkbox.show:after {
+    display: block;
+}
+.find_PW {
+    border-bottom: 1px solid #121214;
+    margin-top: 6px;
+    cursor: pointer;
+}
+.find_PW_a {
+    display: none;
+}
+.join_btn {
+    width: 100%;
+    height: 65px;
+    border: 1px solid #000;
+    background: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: .3s;
+    color: #121214;
+}
+.join_btn:hover {
+    background: #000;
+    color: #fff;
+}
+.join_link {
+    transition: .3s;
+}
+.join_btn:hover .join_link {
+    color: #fff;
+}
+.sns_txt {
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    margin: 52px 0 20px;
+}
+.login_sns {
+    display: block;
+    width: 100%;
+    height: 54px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.login_sns ~ .login_sns {
+    margin-top: 11px;
+}
+.naver {
+    background: #63c33d;
+}
+.kakako {
+    background: #fae301;
+    color: #3a1c1b;
+}
+.facebook {
+    background: #1777f0;
+}
+.sns_logo {
+    display: inline-block;
+    position: relative;
+    margin-right: 6px;
+}
+.naver_logo {
+    background: url(../images/login_naver.png) no-repeat 50% / cover;
+    width: 18px;
+    height: 18px;
+    top: 3px;
+}
+.kakao_logo {
+    background: url(../images/login_kakao.png) no-repeat 50% / cover;
+    width: 26px;
+    height: 23px;
+    top: 5px;
+}
+.facebook_logo {
+    background: url(../images/login_facebook.png) no-repeat 50% / cover;
+    width: 14px;
+    height: 24px;
+    top: 5px;
+}
+
+/*비밀번호찾기 모달*/
+.PW_modal_wrap {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 549px;
+    background: rgba(255,255,255,.96);
+    box-shadow: 1px 2px 32px 0px rgba(0, 0, 0, 0.25);
+    border: 1px solid #d7d7d7;
+    padding: 94px 61px 60px;
+    box-sizing: border-box;
+    z-index: 2;
+    display: none;
+}
+.step1, .step2 {
+    width: 100%;
+    height: 100%;
+}
+.step1.hide {
+    display: none;
+}
+.PW_modal_wrap.show {
+    display: block;
+}
+.PW_close {
+    background: url(../images/PW_close.png) no-repeat 50% / cover;
+    width: 28px;
+    height: 28px;
+    position: absolute;
+    right: 32px;
+    top: 32px;
+    cursor: pointer;
+}
+.PW_title {
+    font-size: 26px;
+}
+.PW_subTxt {
+    font-size: 16px;
+    color: #797979;
+    font-weight: 500;
+    margin-top: 30px;
+}
+.PW_input_box {
+    width: 95%;
+    margin: 48px auto 0;
+}
+.PW_input_title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-left: 14px;
+}
+.PW_input {
+    border-bottom: 1px solid #dfdfdf;
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+}
+.btn_certify, .btn_ok {
+    display: block;
+    width: 217px;
+    height: 64px;
+    border-radius: 32px;
+    background: #004bad;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 35px auto 0;
+    cursor: pointer;
+    box-shadow: 5px 6px 5px 0px rgba(0, 0, 0, 0.1);
+}
+.step2 {
+    display: none;
+}
+.step1.hide ~ .step2 {
+    display: block;
+}
+
+@media screen and (max-width:500px) {
+    .login_wrap {
+        padding: 117px 0 60px;
+    }
+    .login_title {
+        font-size: 28px;
+    }
+    .com_wid {
+        width: 90%;
+    }
+    .login_box2 {
+        margin-top: 23px;
+    }
+    .login_input_box {
+        width: 69%;
+    }
+    .login_input {
+        height: 35px;
+        font-size: 14px;
+    }
+    .login_btn {
+        width: 28%;
+        font-size: 13px;
+    }
+    .choice_wrap {
+        font-size: 13px;
+    }
+    .checkbox {
+        width: 15px;
+        height: 15px;
+        top: 3px;
+    }
+    .checkbox:after {
+        width: 17px;
+        height: 13px;
+        top: -2px;
+        left: 3px;
+    }
+    .find_PW_p {
+        display: none;
+    }
+    .find_PW_a {
+        display: block;
+    }
+    .join_btn {
+        height: 50px;
+        font-size: 15px;
+        margin-top: 25px;
+    }
+    .sns_txt, .login_sns {
+        font-size: 13px;
+    }
+    .sns_txt {
+        margin: 41px 0 15px;
+    }
+    .login_sns {
+        height: 39px;
+        border-radius: 2px;
+    }
+    .sns_logo {
+        margin-right: 3px;
+    }
+    .naver_logo {
+        width: 12px;
+        height: 12px;
+        top: 1px;
+    }
+    .kakao_logo {
+        width: 18px;
+        height: 15px;
+        top: 3px;
+    }
+    .facebook_logo {
+        width: 9px;
+        height: 16px;
+        top: 3px;
+    }
+    
+    /*비밀번호 찾기 모달*/
+    .PW_modal_wrap, .blur {
+        display: none;
+    }
+    .PW_modal_wrap {
+        width: 90%;
+        padding: 74px 41px 50px;
+    }
+    .PW_close {
+        width: 14px;
+        height: 14px;
+        right: 23px;
+        top: 23px;
+    }
+    .PW_title {
+        font-size: 20px;
+    }
+    .PW_subTxt {
+        font-size: 13px;
+        margin-top: 15px;
+    }
+    .PW_input_box {
+        margin: 30px auto 0;
+    }
+    .PW_input_title {
+        font-size: 14px;
+        margin-left: 7px;
+    }
+    .PW_input {
+        padding: 10px 7px;
+        font-size: 14px;
+    }
+    .btn_certify, .btn_ok {
+        width: 55%;
+        height: 50px;
+        font-size: 15px;
+        margin: 25px auto 0;
+    }
+}

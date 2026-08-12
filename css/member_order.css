@@ -1,0 +1,301 @@
+.visual_img {
+    background: url(../images/member_visual.png) no-repeat 50% / cover;
+}
+.member_box {
+    padding: 60px 0 68px;
+    border: 1px solid #dfdfdf;
+    box-sizing: border-box;
+    border-radius: 24px;
+    margin-top: 36px;
+    transition: .3s;
+    position: relative;
+}
+.charge_box {
+    width: 460px;
+    margin: 0 auto;
+}
+.btn_charging {
+    display: block;
+    width: 217px;
+    height: 64px;
+    background: #004bad;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    line-height: 64px;
+    border-radius: 32px;
+    box-shadow: 5px 6px 5px 0px rgba(0, 0, 0, 0.1);
+    margin-top: 65px;
+    margin: 35px auto 0;
+}
+.ann_txt,
+.ann_txt2 {
+    margin-left: 37px;
+}
+.ann_txt {
+    font-size: 18px;
+    margin-top: 40px;
+}
+.warning_icon {
+    display: inline-block;
+    background: url(../images/warning_icon.png) no-repeat 50% / cover;
+    width: 22px;
+    height: 27px;
+    position: relative;
+    top: 6px;
+}
+.ann_txt2 {
+    font-size: 16px;
+    line-height: 30px;
+    margin-top: 24px;
+}
+.charge_title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-left: 27px;
+}
+.dash_txt2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 37px 0 0 27px;
+}
+.dash2 {
+    display: inline-block;
+    background: #004bad;
+    width: 10px;
+    height: 4px;
+    border-radius: 24px;
+    position: relative;
+    bottom: 4px;
+}
+.charge_list_box {
+    font-size: 16px;
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    padding: 0 45px;
+    box-sizing: border-box;
+    border: 1px solid #dfdfdf;
+    border-radius: 10px;
+    background: #fff;
+    position: relative;
+    cursor: pointer;
+    margin-top: 15px;
+    z-index: 1;
+}
+.charge_list_box.show {
+    border-radius: 10px 10px 0 0;
+}
+.charge_list {
+    border: 1px solid #dfdfdf;
+    border-radius: 10px;
+    width: 100%;
+    background: #fff;
+    position: absolute;
+    left: -1px;
+    top: 58px;
+    display: none;
+}
+.option {
+    padding: 0 45px;
+    height: 57px;
+    border-top: 1px solid #f7f7f7;
+}
+.option:hover {
+    background: #fafbfc;
+}
+.option:nth-last-child(1) {
+    border-radius: 0 0 10px 10px;
+}
+.charge_list_box.show .charge_list {
+    border-radius: 0 0 10px 10px;
+}
+.charge_down {
+    position: absolute;
+    right: 44px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/charge_down.png) no-repeat 50% / cover;
+    width: 18px;
+    height: 11px;
+}
+.charge_list_box.show .charge_down {
+    background: url(../images/charge_up.png) no-repeat 50% / cover;
+}
+.coin_input {
+    display: block;
+    font-size: 16px;
+    width: 90%;
+    border-bottom: 1px solid #dfdfdf;
+    padding: 16px 24px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+.pay_sum {
+    width: 100%;
+    height: 65px;
+    line-height: 65px;
+    padding: 0 45px;
+    border-radius: 10px;
+    background: #f5f7fa;
+    margin-top: 30px;
+    font-size: 18px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+.vat {
+    color: #5b5c5e;
+    font-size: 16px;
+}
+.pay_num {
+    font-size: 16px;
+}
+.pay_num > .mont {
+    font-size: 20px;
+    font-weight: 600;
+}
+.agree_wrap {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 25px;
+    cursor: default;
+}
+.chk_box {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #727272;
+    position: relative;
+    top: 4px;
+    margin-right: 7px;
+}
+.chk_box:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 6px;
+    background: url(../images/login_check.png) no-repeat 50% / cover;
+    width: 23px;
+    height: 18px;
+    display: none;
+}
+.chk_box.show:after {
+    display: block;
+}
+
+
+@media screen and (max-width:600px) {
+    .member_box {
+        padding: 18px 0 23px;
+        margin-top: 16px;
+    }
+    .charge_box {
+        width: 90%;
+    }
+    .charge_title {
+        font-size: 16px;
+        margin-left: 0;
+    }
+    .dash_txt2 {
+        font-size: 14px;
+        margin: 23px 0 0 0;
+    }
+    .dash2 {
+        width: 5px;
+        height: 2px;
+        border-radius: 2px;
+    }
+    .btn_charging {
+        width: 190px;
+        height: 47px;
+        font-size: 13px;
+        line-height: 47px;
+        border-radius: 23px;
+        box-shadow: 5px 6px 5px 0px rgba(0, 0, 0, 0.1);
+        margin: 27px auto 0;
+    }
+    .ann_txt,
+    .ann_txt2 {
+        margin-left: 12px;
+    }
+    .ann_txt {
+        font-size: 12px;
+        margin-top: 20px;
+    }
+    .warning_icon {
+        width: 14px;
+        height: 16px;
+        top: 3px;
+    }
+    .ann_txt2 {
+        font-size: 12px;
+        line-height: 16px;
+        margin-top: 11px;
+    }
+    .charge_list_box {
+        font-size: 13px;
+        height: 38px;
+        line-height: 38px;
+        padding: 0 20px;
+        border-radius: 5px;
+    }
+    .charge_list_box.show {
+        border-radius: 5px 5px 0 0;
+    }
+    .charge_list {
+        top: 36px;
+        border-radius: 5px;
+    }
+    .charge_list_box.show .charge_list {
+        border-radius: 0 0 5px 5px;
+    }
+    .option {
+        padding: 0 20px;
+        height: 38px;
+    }
+    .option:nth-last-child(1) {
+        border-radius: 0 0 5px 5px;
+    }
+    .charge_down {
+        width: 11px;
+        height: 6px;
+        right: 29px;
+    }
+    .coin_input {
+        font-size: 13px;
+        width: 100%;
+        padding: 10px 20px;
+    }
+    .pay_sum {
+        height: 45px;
+        line-height: 45px;
+        padding: 0 23px;
+        border-radius: 5px;
+        margin-top: 40px;
+        font-size: 12px;
+    }
+    .vat, .pay_num {
+        font-size: 11px;
+    }
+    .pay_num > .mont {
+        font-size: 14px;
+    }    
+    .agree_wrap {
+        font-size: 12px;
+        margin-top: 20px;
+    }
+    .chk_box {
+        width: 12px;
+        height: 12px;
+        top: 2px;
+        margin-right: 4px;
+    }
+    .chk_box:after {
+        bottom: 3px;
+        width: 15px;
+        height: 12px;
+    }
+}

@@ -1,0 +1,285 @@
+.withdraw_visual {
+    height: 108px;
+}
+.nav_txt {
+    display: flex;
+    position: relative;
+    z-index: 2;
+    width: 80%;
+}
+.nav_txt:before, 
+.nav_txt:after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 100%;
+    display: none;
+}
+.nav_txt:before {
+    left: 62px;
+    top: 0;
+    background: linear-gradient(to left,rgba(255,255,255,0),#fff 83.34%);
+}
+.nav_txt:after { 
+    right: 0;
+    top: 0;
+    background: linear-gradient(to right,rgba(255,255,255,0),#fff 83.34%);
+}
+.nav_arrow {
+    margin: 34px 32px 0 22px;
+}
+.sub_nav_wrap {
+    overflow: auto;
+    overflow-y: hidden;
+}
+.sub_nav_box {
+    width: 350px;
+}
+.sub_nav ~ .sub_nav {
+    margin-left: 40px;
+}
+.sub_nav.on {
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+}
+.withdraw_wrap {
+    width: 964px;
+    margin: 0 auto;
+    padding: 72px 0 130px;
+    transition: .3s;
+}
+.withdraw_title {
+    font-size: 24px;
+    font-weight: 700;
+}
+.withdraw_txt_wrap {
+    border-top: 2px solid #121214;
+    border-bottom: 1px solid #121214;
+    padding: 39px 10px 35px;
+    margin-top: 40px;
+    font-size: 18px;
+    line-height: 30px;
+    transition: .3s;
+}
+.withdraw_txt01 {
+    font-size: 22px;
+    font-weight: 500;
+    transition: .3s;
+}
+.withdraw_txt ~ .withdraw_txt {
+    margin-top: 20px;
+    font-weight: 400;
+}
+.email_wrap {
+    margin-top: 55px;
+}
+.chk_email {
+    font-size: 18px;
+    font-weight: 500;
+}
+.email_box {
+    display: inline-block;
+    width: 432px;
+    position: relative;
+    margin-left: 20px;
+}
+.email_input {
+    width: 100%;
+    padding: 19px 130px 19px 19px;
+    box-sizing: border-box;
+    font-size: 16px;
+    border: none;
+    border-bottom: 1px solid #dedede;
+}
+.email_input::placeholder {
+    color: #121214;
+}
+.email_input:focus {
+    outline: none;
+    border-bottom: 1px solid #121214;
+}
+.email_ok {
+    position: absolute;
+    right: 13px;
+    bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    width: 111px;
+    height: 41px;
+    border-radius: 20px;
+    background: #f0f6fa;
+    cursor: pointer;
+    text-align: center;
+    line-height: 39px;
+}
+.agree_box {
+    text-align: center;
+    transition: .3s;
+    cursor: pointer;
+    width: 200px;
+    margin: 47px auto 0;
+}
+.agree_chkbox {
+    display: inline-block;
+    width: 19px;
+    height: 19px;
+    border: 1px solid #727272;
+    position: relative;
+    top: 3px;
+}
+.agree_chkbox:after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    background: url(../images/login_check.png) no-repeat 50% / cover;
+    width: 23px;
+    height: 18px;
+    display: none;
+}
+.agree_box.show .agree_chkbox:after {
+    display: block;
+}
+.agree_txt {
+    font-size: 18px;
+    font-weight: 500;
+    margin-left: 10px;
+}
+.btn_withdraw {
+    display: block;
+    margin: 0 auto;
+    width: 432px;
+    height: 64px;
+    background: #121214;
+    color: #fff;
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 35px;
+    transition: .3s;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width:1300px) {
+    .nav_arrow {
+        margin: 24px 32px 0 22px;
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .withdraw_wrap {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:900px) {
+    .withdraw_visual {
+        height: 60px;
+    }
+    .chk_email {
+        margin-left: 17px;
+    }
+    .email_box {
+        display: block;
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .nav_arrow {
+        margin: 26px 32px 0 22px;
+        height: 9px;
+    }
+    .sub_nav_wrap {
+        width: 100%;
+    }
+    .sub_nav ~ .sub_nav {
+        margin-left: 20px;
+    }
+    .sub_nav_wrap {
+        margin-left: -20px;
+        padding: 0 35px;
+    }
+    .nav_txt {
+        margin-left: 27px;
+    }
+    .nav_txt:before, 
+    .nav_txt:after {
+        display: block;
+    }
+    .nav_txt:before {
+        left: 95px;
+    }
+    .withdraw_wrap {
+        padding: 40px 0 58px;
+    }
+    .withdraw_txt_wrap {
+        padding: 20px 10px 24px;
+        font-size: 12px;
+        line-height: 19px;
+        margin-top: 26px;
+    }
+    .withdraw_txt01 {
+        font-size: 16px;
+    }
+    .email_wrap {
+        margin-top: 40px;
+    }
+    .chk_email {
+        margin-left: 13px;
+        font-size: 14px;
+    }
+    .email_input {
+        padding: 12px 89px 12px 13px;
+        font-size: 14px;
+    }
+    .email_ok {
+        width: 90px;
+        height: 33px;
+        font-size: 13px;
+        bottom: 5px;
+        right: 0;
+    }
+    .agree_box {
+        margin-top: 20px;
+        text-align: left;
+        margin-left: 14px;
+        width: 140px;
+    }
+    .agree_chkbox {
+        width: 15px;
+        height: 15px;
+    }
+    .agree_chkbox:after {
+        width: 17px;
+        height: 13px;
+        bottom: 2px;
+        left: 2px;
+    }
+    .agree_txt {
+        font-size: 14px;
+        margin-left: 4px;
+    }
+    .btn_withdraw {
+        width: 100%;
+        height: 47px;
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .nav_arrow {
+        margin: 19px 20px 0 13px;
+        height: 6px;
+    }
+    .sub_nav_wrap::-webkit-scrollbar {
+        display: none; /* Chrome, Safari, Opera*/
+    }
+    .sub_nav_box {
+        width: 260px;
+    }
+    .nav_txt:before {
+        left: 62px;
+    }
+}

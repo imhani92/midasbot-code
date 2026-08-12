@@ -1,0 +1,134 @@
+.visual_img {
+    background: url(../images/midas_visual.png) no-repeat 50% / cover;
+}
+.manual_wrap {
+    padding: 74px 0 130px;
+}
+.dash_txt, 
+.dash_sub_txt,
+.keyword_wrap,
+.manual_box {
+    width: 1200px;
+    margin: 0 auto;
+}
+.keyword_wrap {
+    margin-top: 36px;
+}
+.keyword {
+    display: inline-block;
+    height: 38px;
+    padding: 0 20px;
+    background: #eeeeee;
+    font-size: 16px;
+    line-height: 37px;
+    border-radius: 19px;
+    transition: .3s;
+    cursor: pointer;
+}
+.keyword.on {
+    background: #59595a;
+    color: #fff;
+}
+.keyword ~ .keyword {
+    margin-left: 4px;
+}
+.manual_box {
+    margin-top: 20px;
+}
+.manual_list ~ .manual_list {
+    margin-top: 40px;
+}
+.manual_img_box {
+    display: block;
+    width: 1087px;
+    height: 100%;
+    border: 1px solid #727272;
+    transition: .3s;
+    overflow: hidden;
+}
+.manual_img_box > .manual_img {
+    width: 101%;
+    height: 101%;
+    display: block;
+    margin-left: -1px;
+}
+.manual_title {
+    color: #0059cb;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 20px 0 0 20px;
+    transition: .3s;
+}
+.manual_sub {
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 30px;
+    margin: 10px 0 0 40px;
+    transition: .3s;
+}
+.manual_sub.care {
+    color: #737373;
+    line-height: 24px;
+    letter-spacing: -0.020em;
+}
+
+@media screen and (max-width:1200px) {
+    .dash_txt, 
+    .dash_sub_txt,
+    .manual_box {
+        width: 90%;
+        margin: 0 auto;
+    }
+    .keyword_box {
+        padding: 0 5% 0;
+    }
+    .manual_img_box {
+        width: 100%;
+    }
+    .manual_box {
+        margin-top: 20px;
+    }
+}
+
+@media screen and (max-width:800px) {
+    .none {
+        display: none;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .manual_wrap {
+        padding: 41px 0 58px;
+    }
+    .keyword_wrap {
+        overflow-x: auto;
+        margin-top: 16px;
+        width: 100%;
+    }
+    .keyword_box {
+        width: 506px;
+    }
+    .keyword {
+        height: 25px;
+        font-size: 10px;
+        border-radius: 12px;
+        line-height: 24px;
+    }
+    .keyword ~ .keyword {
+        margin-left: 2px;
+        padding: 0 13px;
+    }
+    .manual_list ~ .manual_list {
+        margin-top: 25px;
+    }
+    .manual_title {
+        font-size: 12px;
+        margin: 3px 0 0 6px;
+    }
+    .manual_sub {
+        font-size: 11px;
+        line-height: 19px;
+        margin: 0 0 0 13px;
+    }
+}

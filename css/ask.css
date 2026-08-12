@@ -1,0 +1,175 @@
+.visual_img {
+    background: url(../images/support_visual.png) no-repeat 50% / cover;
+}
+.ask_wrap {
+    width: 1087px;
+    margin: 74px auto 130px;
+    transition: .3s;
+}
+.ask_sub_title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #aeaeae;
+    margin-left: 20px;
+}
+.ask_box {
+    margin-top: 34px;
+}
+.ask_list {
+    border-top: 1px solid #dedede;
+    border-bottom: 1px solid #dedede;
+}
+.ask_list.show {
+    border-top: 2px solid #121214;
+    border-bottom: 1px solid #121214;
+}
+.ask_list ~ .ask_list {
+    margin-top: 20px;
+}
+.ask_title {
+    font-size: 20px;
+    font-weight: 500;
+    height: 80px;
+    line-height: 80px;
+    padding-left: 40px;
+    box-sizing: border-box;
+    transition: .3s;
+    position: relative;
+}
+.ask_title > .mont {
+    font-size: 16px;
+    color: #004bad;
+    position: relative;
+    bottom: 2px;
+    margin-right: 22px;
+}
+.arrow_icon {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/arrow_down.png) no-repeat 50% / cover;
+    width: 12px;
+    height: 7px;
+    transition: .3s;
+}
+.ask_list.show .arrow_icon {
+    background: url(../images/arrow_up.png) no-repeat 50% / cover;
+}
+.ask_reply {
+    background: #fafbfc;
+    padding: 40px 63px 54px;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    border-top: 1px solid #dedede;
+    display: none;
+}
+.icon_A {
+    font-size: 18px;
+    font-weight: 600;
+    margin-right: 11px;
+    float: left;
+}
+.reply_text {
+    float: left;
+    width: 90%;
+}
+
+
+
+
+
+
+
+
+@media screen and (max-width:1200px) {
+    .ask_wrap {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:800px) {
+    .ask_title {
+        padding-top: 18px;
+        line-height: normal;
+        font-size: 16px;
+    }
+    .ask_title > .mont {
+        display: block;
+    }
+    .ask_reply {
+        padding: 30px 43px 44px;
+        font-size: 14px;
+    }
+    .icon_A {
+        font-size: 16px;
+    }
+    
+    .reply_text {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .ask_wrap {
+        margin: 39px auto 130px;
+    }
+    .ask_sub_title {
+        font-size: 12px;
+        display: block;
+        margin-left: 0;
+        margin-top: 4px;
+    }
+    .ask_box {
+        margin-top: 22px;
+    }
+    .ask_list ~ .ask_list {
+        margin-top: 7px;
+    }
+    .ask_title {
+        height: 72px;
+        padding-left: 15px;
+        font-size: 12px;
+    }
+    .ask_title > .mont {
+        font-size: 12px;
+    }
+    .arrow_icon {
+        top: 20px;
+        transform: translateY(0);
+        width: 10px;
+        height: 6px;
+        right: 15px;
+    }
+    .ask_reply {
+        padding: 25px 15px 32px;
+        font-size: 12px;
+        font-weight: 500;
+        flex-direction: column;
+    }
+    .icon_A {
+        font-size: 12px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

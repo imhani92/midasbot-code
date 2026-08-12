@@ -1,0 +1,204 @@
+.modify_visual {
+    height: 108px;
+}
+.nav_txt {
+    display: flex;
+    position: relative;
+    z-index: 2;
+    width: 80%;
+}
+.nav_txt:before, 
+.nav_txt:after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 100%;
+    display: none;
+}
+.nav_txt:before {
+    left: 62px;
+    top: 0;
+    background: linear-gradient(to left,rgba(255,255,255,0),#fff 83.34%);
+}
+.nav_txt:after { 
+    right: 0;
+    top: 0;
+    background: linear-gradient(to right,rgba(255,255,255,0),#fff 83.34%);
+}
+.nav_arrow {
+    margin: 34px 32px 0 22px;
+}
+.sub_nav_wrap {
+    overflow: auto;
+    overflow-y: hidden;
+}
+.sub_nav_box {
+    width: 350px;
+}
+.sub_nav ~ .sub_nav {
+    margin-left: 40px;
+}
+.sub_nav.on {
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+}
+.modify_wrap {
+    width: 434px;
+    margin: 0 auto;
+    padding: 71px 0 130px;
+    transition: .3s;
+}
+.modify_title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-left: 20px;
+}
+.modify_box {
+    border-top: 2px solid #121214;
+    margin-top: 36px;
+}
+.modify_list {
+    padding: 28px 0;
+    box-sizing: border-box;
+    position: relative;
+}
+.modify_list ~ .modify_list {
+    margin-top: 5px;
+}
+.modify_name {
+    font-size: 18px;
+    margin-left: 20px;
+}
+.modify_input {
+    width: 100%;
+    border-bottom: 1px solid #dedede;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+.modify_input:focus {
+    border-bottom: 1px solid #121214;
+}
+.modify_input.id_email::placeholder {
+    color: #121214;
+}
+.error {
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+}
+.btn_phone {
+    position: absolute;
+    right: 32px;
+    bottom: 39px;
+    width: 111px;
+    height: 41px;
+    border-radius: 20px;
+    background: #f0f6fa;
+    font-weight: 500;
+    font-size: 16px;
+}
+.btn_modify {
+    width: 100%;
+    height: 64px;
+    background: #121214;
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 38px;
+}
+
+
+@media screen and (max-width:1300px) {
+    .nav_arrow {
+        margin: 24px 32px 0 22px;
+    }
+}
+
+@media screen and (max-width:900px) {
+    .modify_visual {
+        height: 60px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .nav_arrow {
+        margin: 26px 32px 0 22px;
+        height: 9px;
+    }
+    .sub_nav_wrap {
+        width: 100%;
+    }
+    .sub_nav ~ .sub_nav {
+        margin-left: 20px;
+    }
+    .sub_nav_wrap {
+        margin-left: -20px;
+        padding: 0 35px;
+    }
+    .nav_txt {
+        margin-left: 27px;
+    }
+    .nav_txt:before, 
+    .nav_txt:after {
+        display: block;
+    }
+    .nav_txt:before {
+        left: 95px;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .nav_arrow {
+        margin: 19px 20px 0 13px;
+        height: 6px;
+    }
+    .sub_nav_wrap::-webkit-scrollbar {
+        display: none; /* Chrome, Safari, Opera*/
+    }
+    .sub_nav_box {
+        width: 260px;
+    }
+    .nav_txt:before {
+        left: 62px;
+    }
+    .modify_wrap {
+        width: 90%;
+        padding: 40px 0 58px;
+    }
+    .modify_title {
+        margin-left: 13px;
+    }
+    .modify_box {
+        margin-top: 25px;
+    }
+    .modify_list {
+        padding: 22px 0;
+    }
+    .modify_list ~ .modify_list {
+        margin-top: 0;
+    }
+    .modify_name {
+        font-size: 14px;
+        margin-left: 13px;
+    }
+    .modify_input {
+        font-size: 14px;
+        padding: 11px 13px;
+    }
+    .error {
+        left: 13px;
+    }
+    .btn_phone {
+        font-size: 13px;
+        width: 90px;
+        height: 33px;
+        bottom: 29px;
+        right: 10px;
+    }
+    .btn_modify {
+        height: 47px;
+        font-size: 13px;
+        margin-top: 16px;
+    }
+}

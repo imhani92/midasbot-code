@@ -1,0 +1,193 @@
+.visual_img {
+    background: url(../images/support_visual.png) no-repeat 50% / cover;
+}
+.support_wrap {
+    margin: 74px auto 130px;
+    position: relative;
+}
+.dash_txt {
+    width: 1087px;
+    margin: 0 auto;
+    transition: .3s;
+    position: relative;
+    z-index: 2;
+}
+.dash_sub_txt {
+    display: none;
+    color: #aeaeae;
+    margin-top: 2px;
+    margin-left: 0;
+    font-size: 12px;
+}
+.center_txt_wrap {
+    position: absolute;
+    top: -74px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: #fafbfc;
+    padding: 132px 0 73px;
+    transition: .3s;
+}
+.center_txt_box {
+    width: 1067px;
+    margin: 0 auto;
+    position: relative;
+}
+.cen_title { 
+    font-size: 22px;
+}
+.center_txt_box > .mont {
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 16px;
+}
+.cen_bottom {
+    font-size: 18px;
+    margin-top: 7px;
+}
+.btn_kakao {
+    width: 217px;
+    height: 64px;
+    line-height: 64px;
+    border: 1px solid #121214;
+    font-size: 18px;
+    font-weight: 700;
+    background: #fafbfc;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    cursor: pointer;
+    transition: .3s;
+    color: #121214;
+}
+.kakao_icon {
+    display: inline-block;
+    background: url(../images/kakao_icon.png) no-repeat 50% / cover;
+    width: 37px;
+    height: 37px;
+    position: relative;
+    top: 11px
+}
+.support_img_wrap {
+    width: 1087px;
+    margin: 238px auto 0;
+}
+.support_img_list ~ .support_img_list {
+    margin-top: 36px;
+}
+.support_img_box {
+    width: 100%;
+    box-sizing: border-box;
+}
+.support_title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #004bad;
+    margin: 0 0 22px 20px;
+}
+.support_img_box > .support_img {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #727272;
+}
+.support_txt {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 21px 0 0 20px;
+}
+
+
+@media screen and (max-width:1200px) {
+    .support_wrap {
+        margin: 74px auto 130px;
+    }
+    .dash_txt,
+    .center_txt_box,
+    .support_img_wrap {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .center_txt_wrap {
+        padding: 132px 0 130px;
+    }
+    .btn_kakao {
+        right: auto;
+        left: 0;
+        bottom: -94px;
+    }
+    
+    .btn_kakao {
+        bottom: -80px;
+        left: 50%; 
+        transform: translateX(-50%);
+    }
+    .support_img_wrap {
+        margin: 287px auto 0;
+    }
+}
+
+@media screen and (max-width:900px) {
+    .cen_title,
+    .center_txt_box > .mont {
+        font-size: 13px;
+    }
+    .cen_bottom {
+        font-size: 12px;
+    }
+    .center_txt_wrap {
+        top: 43px;
+        padding: 43px 0 73px;
+    }
+    .btn_kakao {
+        width: 190px;
+        height: 47px;
+        font-size: 13px;
+        line-height: 45px;
+        bottom: -60px;
+    }
+    .kakao_icon {
+        width: 22px;
+        height: 22px;
+        top: 5px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .support_wrap {
+        margin: 38px auto 58px;
+    }
+    .dash_sub_txt {
+        display: block;
+    }
+    .center_txt_wrap {
+        top: 60px;
+        padding: 25px 0 73px;
+    }
+    .center_txt_box > .mont {
+        margin-top: 5px;
+    }
+    .cen_bottom {
+        margin-top: 8px;
+    }
+    .txt_b {
+        display: block;
+    }
+    .support_img_wrap {
+        margin: 216px auto 0;
+    }
+    .support_img_list ~ .support_img_list {
+        margin-top: 23px;
+    }
+    .support_title {
+        font-size: 12px;
+        margin: 0 0 10px 13px;
+        padding-top: 24px;
+    }
+    .support_txt {
+        font-size: 11px;
+        margin: 7px 0 0 6px;
+    }
+}

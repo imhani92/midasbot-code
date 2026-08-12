@@ -1,0 +1,17 @@
+/* 메인 .sec04 슬라이드 버튼에 적용할 css */
+.swiper-button-next:after, .swiper-button-prev:after {background: none;}
+.sec04 p.aos-animate {text-align: left;}
+.sec04 .swiper-button-next {background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAkAAAAOCAYAAAD9lDaoAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAeklEQVQokY3POwoCQRBF0UMLBgamOoswGHAJIoihqUueZfgLDVWENrCDDqqZedGDutyqmvlnhyUeGjkh4411BCQsSp9jaIFwLLaMC7qp4GTjqgVu8CzgB30KoFz1aO5QrbtFD9TAdQwIDecxQ8Kr9C+2uEfHwh59a/gDtjAjYTWlgEEAAAAASUVORK5CYII=) no-repeat 50% / cover; right: 104px; top: 115px;}
+.sec04 .swiper-button-prev {background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAkAAAAOCAYAAAD9lDaoAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAdklEQVQokZ3QMQrCQBSE4Y8UFl5Ac4iAgkcQQSxtPXKOoaZNqSLEwlfIsruK0zyG+ZkHQ1krbCu5Je6YcGwKQI9Z+HkKtDhHw4RDrqEKLL4BazwiHNGlQJNcAWfV4vrxbl8DL7+CfzWecosP2OAZ/lZq4z3NDl6RdCKYTUpmagAAAABJRU5ErkJggg==) no-repeat 50% / cover; left: unset; right: 178px; top: 115px;}
+.sec04 .swiper-pagination, .sec04 .swiper-button-next, .sec04 .swiper-button-prev {z-index: 1;}
+@media screen and (max-width:900px) {
+    .sec04 .swiper-button-next {right: 36px};
+    .sec04 .swiper-button-prev {right: 97px;}
+    .sec04 .swiper-button-next, .swiper-button-prev {top: 61px; width: 6px; height: 10px;}
+    .swiper-slide.sec04_txt01 {padding: 96px 20px 0 25px;}
+}
+
+/* 제가 작업한 css가 app.css에 하나로 통합되다 보니 발생한 문제 인것 같습니다~ 
+   기존에 메인에 적용한 슬라이드에다 이번에 작업한 app매뉴얼 슬라이드가 겹치면서 발생한 문제 인것 같아 메인 섹션4 번에 적용할 css는 .sec04 하위로 넣었으니 적용 부탁드립니다~
+   그리고 검색 버튼을 눌렀을때 적용할 bg white가 적용되지 않는것 같아 이부분은 css는 있으니 확인하시고 태그만 넣어주시면 될것 같습니다!
+   마지막으로 스크롤시 일정부분에서 오른쪽 하단에 top버튼이 노출되지 않습니다! 이것도 확인 부탁 드리겠습니다~ */

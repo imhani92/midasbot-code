@@ -1,0 +1,36 @@
+.personal_visual {
+    height: 108px;
+}
+.personal_wrap {
+    padding: 130px 0;
+    transition: .3s;
+}
+.personal_title {
+    font-size: 24px;
+    font-weight: 700;
+}
+.personal_txt {
+    margin-top: 30px;
+    font-size: 16px;
+    line-height: 30px;
+}
+
+@media screen and (max-width:900px) {
+    .personal_visual {
+        height: 60px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .personal_wrap {
+        padding: 40px 0 58px;
+    }
+    .personal_title {
+        font-size: 20px;
+    }
+    .personal_txt {
+        margin-top: 20px;
+        font-size: 14px;
+        line-height: 26px;
+    }
+}

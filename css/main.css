@@ -1,0 +1,778 @@
+.main_wrap {
+    overflow-x: hidden;
+}
+/*섹션1 영역*/
+.sec01 {
+    background: url(../images/main_img.png) no-repeat 50% / cover;
+    width: 100%;
+    height: 984px;
+    transition: .3s;
+}
+.sec01_text_wrap {
+    position: absolute;
+    top: 213px;
+    left: 311px;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #fff;
+    transition: .3s;
+}
+.color_c {
+    color: #70f3ff;
+}
+.b_txt {
+    color: rgba(255,255,255,.60);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 32px;
+    letter-spacing: -0.030em;
+    margin-top: 40px;
+}
+
+/*섹션2 영역*/
+.sec02 {
+    background: #f0f5f7;
+    position: relative;
+    width: 100%;
+    height: 824px;
+}
+.sec02_img01 {
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: url(../images/sec02_img.png) no-repeat 100% / cover;
+    width: 957px;
+    height: 824px;
+    z-index: 2;
+}
+.sec02_img_wrap {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 963px;
+    height: 824px;
+}
+.back {
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: #f0f5f7;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+@keyframes img01 {
+    0% {
+        right: 0;
+    }
+    100% {
+        right: -100%;
+    }
+}
+.sec02.show .back {
+    animation: img01 .3s linear;
+    animation-fill-mode: both;
+}
+.sec02_img02 {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: url(../images/sec02_img02.png) no-repeat 100% / cover;
+    width: 963px;
+    height: 824px;
+}
+.sec02_txt_wrpa {
+    margin: 234px 0 0 138px;
+    transition: .3s;
+}
+.sec02_txt1 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.040em;
+    line-height: 60px;
+}
+.sec02_txt2 {
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: 400;
+    margin-top: 50px;
+}
+
+/*섹션3 영역*/
+.sec03 {
+    padding: 163px 0;
+}
+.sec03_text_wrap {
+    text-align: center;
+}
+.sec03_txt01 {
+    font-size: 40px;
+    line-height: 60px;
+    font-weight: 700;
+    transition: .3s;
+}
+.sec03_txt02 {
+    margin-top: 44px;
+}
+.sec03_txt02,
+.sec03_txt03 {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    transition: .3s;
+}
+.sec03_img_wrap {
+    overflow: auto;
+    margin: 93px auto 0;
+    -ms-overflow-style: none;
+}
+/*.sec03_img_wrap::-webkit-scrollbar {
+    display: none;
+}*/
+.sec03_img_box {
+    display: flex;
+    justify-content: space-between;
+    width: 1196px;
+    margin: 0 auto;
+    transition: .3s;
+}
+.sec03_img {
+    width: 375px;
+    height: 505px;
+    background: #eee;
+    cursor: pointer;
+    position: relative;
+}
+.sec03_img ~.sec03_img {
+    margin-left: 37px;
+}
+.sec03_img1 {
+    background: url(../images/sec03_img01.png) no-repeat 50% / cover;
+}
+.sec03_img2 {
+    background: url(../images/sec03_img02.png) no-repeat 50% / cover;
+}
+.sec03_img3 {
+    background: url(../images/sec03_img03.png) no-repeat 50% / cover;
+}
+.sec03_inner_t {
+    font-weight: 700;
+    letter-spacing: -0.040em;
+    color: #fff;
+    font-size: 24px;
+    text-align: center;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.sec03_img:hover .sec03_inner_t {
+    display: none;
+}
+.img_front {
+    display: none;
+    transition: .3s;
+}
+.sec03_img:hover .img_front {
+    display: block;
+}
+.img_front:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(193,214,245,.70);
+    border-radius: 25px;
+    transition: .3s;
+}
+.front_txt, .front_txt2 {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+.front_txt {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 193px;
+}
+.front_txt2 {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    margin-top: 25px;
+}
+
+/*섹션4 영역*/
+.sec04 {
+    background: #eee;
+    position: relative;
+    width: 100%;
+    height: 984px;
+}
+.slide_t_01, .slide_t_02, .slide_t_03 {
+    letter-spacing: -0.030em;
+}
+.slide_t_01 {
+    color: #999999;
+    font-size: 20px;
+    font-weight: 500;
+}
+.slide_t_02 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 60px;
+    margin-top: 10px;
+}
+.slide_t_03 {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    margin-top: 50px;
+}
+.slide_t_03 ~ .slide_t_03 {
+    margin-top: 0;
+}
+.slide_go {
+    display: block;
+    background: url(../images/slide_go.png) no-repeat 50% / cover;
+    width: 52px;
+    height: 12px;
+    position: absolute;
+    right: 100px;
+    bottom: 80px;
+}
+/*섹션4 - 슬라이드 기본 세팅*/
+.img_slider {
+    width: 100%;
+    height: 100%;
+}
+.swiper-container {
+    overflow: visible;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: .3s;
+}
+.swiper-container.gallery-top,
+swiper-container.gallery-thumbs {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.swiper-container.gallery-thumbs {
+    top: -94px;
+    width: 1348px;
+    height: 602px;
+}
+.swiper-slide.sec04_txt01 {
+    width: 100%;
+    height: 100%;
+    background: #f8fbff;
+    padding: 182px 0 0 303px;
+    box-sizing: border-box;
+    transition: .3s;
+}
+.swiper-slide.sec04_img {
+    width: 100%;
+    height: 100%;
+    transition: .3s;
+}
+.sec04_img1 {
+    background: url(../images/sec04_img01.png) no-repeat 50% / cover;
+}
+.sec04_img2 {
+    background: url(../images/sec04_img02.png) no-repeat 50% / cover;
+}
+.sec04_img3 {
+    background: url(../images/sec04_img03.png) no-repeat 50% / cover;
+}
+.sec04_inner_img {
+    width: 100%;
+    height: 100%;
+}
+.swiper-pagination-fraction {
+    width: 33px;
+    height: 20px;
+    left: unset;
+    right: 130px;
+    top: 92px;
+}
+.swiper-button-next:after,
+.swiper-button-prev:after {
+    content: '';
+}
+.swiper-button-next,
+.swiper-button-prev {
+    width: 9px;
+    height: 14px;
+}
+.swiper-button-next {
+    background: url(../images/slide_next.png) no-repeat 50% / cover;
+    right: 104px;
+    top: 115px;
+}
+.swiper-button-prev {
+    background: url(../images/slide_prev.png) no-repeat 50% / cover;
+    left: unset;
+    right: 178px;
+    top: 115px;
+}
+.swiper-pagination-fraction {
+    color: #aeaeae;
+}
+span.swiper-pagination-current {
+    color: #121214;
+}
+
+/*섹션5 영역*/
+.sec05 {
+    margin: 164px 0;
+    position: relative;
+}
+.sec05_title {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.040em;
+    text-align: center;
+}
+.view {
+    text-align: right;
+    position: absolute;
+    top: 0;
+    right: 245px;
+    text-align: 20px;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 40px;
+    transition: .3s;
+}
+.view_arrow {
+    display: inline-block;
+    position: absolute;
+    right: -46px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/sec05_arrow.png) no-repeat 50% / cover;
+    width: 36px;
+    height: 8px;
+}
+.sec05_news_wrap {
+    width: 80%;
+    margin: 45px auto 0;
+    border-top: 2px solid #121214;
+    border-bottom: 1px solid #121214;
+    padding: 77px 65px 94px;
+    box-sizing: border-box;
+    transition: .3s;
+}
+.over {
+     -ms-overflow-style: none;
+}
+.over::-webkit-scrollbar {
+     display: none; /* Chrome, Safari, Opera*/
+}
+.sec05_news_box {
+    display: flex;
+    justify-content: space-between;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+.sec05_news {
+    width: 404px;
+    height: 400px;
+}
+.sec05_news ~ .sec05_news {
+    margin-left: 70px;
+}
+.news_box {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+.news_img {
+    transform: scale(1);
+    transition: .3s;
+}
+.sec05_news:hover .news_img {
+    transform: scale(1.2);
+}
+.sec05_txt {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 36px;
+    letter-spacing: -0.040em;
+    margin-top: 25px;
+}
+.txt_more {
+    font-size: 16px;
+    color: #aeaeae;
+    font-weight: 500;
+    letter-spacing: -0.030em;
+    position: relative;
+    top: 18px;
+}
+.more_arrow {
+    position: absolute;
+    right: -20px;
+    top: 55%;
+    transform: translateY(-50%);
+    background: url(../images/sec05_arrow2.png) no-repeat 50% / cover;
+    width: 7px;
+    height: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:1700px) {
+    /*섹션1 영역*/
+    .sec01_text_wrap {
+        left: 111px;
+    }
+    
+    /*섹션2 영역*/
+    .sec02_img_wrap {
+        width: 45%;
+    }
+    .sec02_img01 {
+        width: 55%;
+    }
+}
+
+@media screen and (max-width:1350px) {
+    /*섹션4 영역*/
+    .swiper-container.gallery-thumbs {
+        width: 90%;
+        top: 0;
+    }
+    .swiper-slide.sec04_txt01 {
+        padding: 130px 0 0 100px;
+    }
+    
+    /*섹션5 영역*/
+    .view {
+        right: 213px;
+    }
+}
+
+@media screen and (max-width:1200px) {
+    .sec02_img01 {
+        width: 100%;
+    }
+    .back {
+        background: none;
+    }
+    .sec02_img02 {
+        background: none;
+    }
+    
+    /*섹션2 영역*/
+    .sec02_img01 {
+        background: url(../images/sec02_img.png) no-repeat 100% 76% / cover;
+    }
+    .sec02_txt_wrpa {
+        margin: 134px 0 0 100px;
+    }
+}
+
+@media screen and (max-width:900px) {
+    /*섹션1 영역*/
+    .sec01_text_wrap {
+        top: 119px;
+        left: 41px;
+        font-size: 30px;
+    }
+    .b_txt {
+        font-size: 16px;
+    }
+    
+    /*섹션2 영역*/
+    .sec02 {
+        background: url(../images/m_sec02_img.png) no-repeat 50% / cover;
+        width: 100%;
+        height: 100vh;
+    }
+    .sec02_img01 {
+        background: none;
+        position: static;
+    }
+    .sec02_txt_wrpa {
+        margin: 0 auto 0;
+        text-align: center;
+        padding-top: 69px;
+    }
+    .sec02_txt1 {
+        color: #fff;
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .sec02_txt2 {
+        color: rgba(255,255,255,.50);
+        font-size: 14px;
+        line-height: 22px;
+        margin-top: 24px;
+    }
+    
+    /*섹션3 영역*/
+    .sec03 {
+        padding: 72px 0;
+    }
+    .sec03_txt01 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .sec03_txt02 {
+        margin-top: 15px;
+    }
+    .sec03_txt02,
+    .sec03_txt03 {
+        font-size: 12px;
+        line-height: 20px;
+    }
+    .sec03_b {
+        display: block;
+    }
+    .sec03_img_wrap {
+        margin-top: 42px;
+    }
+    .sec03_img_box {
+        width: 719px;
+        margin-left: 79px;
+    }
+    .sec03_img {
+        width: 231px;
+        height: 311px;
+    }
+    .sec03_img ~ .sec03_img {
+        margin-left: 13px;
+    }
+    .img_front:after {
+        border-radius: 16px;
+    }
+    .front_txt {
+        font-size: 24px;
+        margin-top: 114px;
+    }
+    .front_txt2 {
+        font-size: 14px;
+        margin-top: 24px;
+        line-height: 18px;
+    }
+    
+    /*섹션4 영역*/
+    .sec04 {
+        height: 100vh;
+        overflow: hidden;
+    }
+    .sec04_img1 {
+        background: url(../images/m_sec04_img01.png) no-repeat 50% / cover;
+    }
+    .sec04_img2 {
+        background: url(../images/m_sec04_img02.png) no-repeat 50% / cover;
+    }
+    .sec04_img3 {
+        background: url(../images/m_sec04_img03.png) no-repeat 50% / cover;
+    }
+    .slide_t_01, .slide_t_02, .slide_t_03 {
+        letter-spacing: -0.015em;
+    }
+    .slide_t_01 {
+        font-size: 16px;
+    }
+    .slide_t_02 {
+        font-size: 20px;
+        line-height: 30px;
+        margin-top: 5px;
+    }
+    .slide_t_03 {
+        font-size: 14px;
+        line-height: 22px;
+        margin-top: 16px;
+    }
+    .slide_t_03 ~ .slide_t_03 {
+        margin-top: 0;
+    }
+    .sec04_b {
+        display: block;
+    }
+    .swiper-container.gallery-thumbs {
+        height: 400px;
+    }
+    .swiper-slide.sec04_txt01 {
+        padding: 96px 0 0 25px;
+    }
+    .swiper-pagination-fraction {
+        top: 35px;
+        right: 53px;
+    }
+    .swiper-button-next, 
+    .swiper-button-prev {
+        top: 61px;
+        width: 6px;
+        height: 10px;
+    }
+    .swiper-button-next {
+        right: 36px;
+    }
+    .swiper-button-prev {
+        right: 97px;
+    }
+    .slide_go {
+        right: 33px;
+        bottom: 47px;
+        width: 43px;
+        height: 10px;
+    }
+    
+    /*섹션5 영역*/
+    .sec05 {
+        margin: 61px 10px;
+    }
+    .sec05_title {
+        font-size: 24px;
+        text-align: left;
+    }
+    .view {
+        right: 50px;
+        line-height: 29px;
+        font-size: 15px;
+        letter-spacing: -0.020em;
+    }
+    .view_arrow {
+        right: -28px;
+        width: 25px;
+        height: 5px;
+    }
+    .sec05_news_wrap {
+        width: 99%;
+        padding: 39px 0;
+        margin: 21px auto 0;
+    }
+    .sec05_news_box {
+        width: 665px;
+        height: 210px;
+        margin: 0 auto;
+        overflow: auto;
+    }
+    .over {
+        overflow: auto;
+        box-sizing: border-box;
+        margin-left: 20px;
+    }
+    .sec05_news {
+        width: 202px;
+    }
+    .sec05_news ~ .sec05_news {
+        margin-left: 13px;
+    }
+    .news_box {
+        height: 125px;
+    }
+    .news_img {
+        width: 100%;
+        height: 100%;
+    }
+    .sec05_txt {
+        font-size: 14px;
+        line-height: 22px;
+        margin-top: 10px;
+    }
+    .txt_more {
+        font-size: 12px;
+        top: 10px;
+    }
+    .more_arrow {
+        right: -13px;
+        width: 4px;
+        height: 9px;
+    }
+}
+
+@media screen and (max-width:720px) {
+    /*섹션1 영역*/
+    .sec01 {
+        background: url(../images/m_main_img.png) no-repeat 50% / cover;
+        height: 100vh;
+    }
+    .sec01_text_wrap {
+        font-size: 26px;
+    }
+    .color_c {
+        display: block
+    }
+    .b_txt {
+        font-size: 13px;
+        line-height: 21px;
+        margin-top: 26px;
+    }
+    .t_none {
+        display: none;
+    }
+    .t_block {
+        display: block;
+    }
+    
+    /*섹션2 영역*/
+    .sec02 {
+        background: url(../images/m_sec02_img.png) no-repeat 50% / cover;
+        width: 100%;
+        height: 100vh;
+        position: static;
+    }
+    .sec02_img01 {
+        background: none;
+    }
+    .sec02_img02 {
+        width: 0;
+        background: none;
+    }
+    
+    /*섹션5 영역*/
+    .sec05_title {
+        margin-left: 20px;
+    }
+    .view {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width:420px) {
+    .over {
+        width: 100%;
+        padding: 0 50px 0 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

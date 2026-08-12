@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+        <meta name="format-detection" content="telephone=no">
+        <title>마이다스봇</title>
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link href="css/common.css" rel="stylesheet">
+        <link href="css/appManual.css" rel="stylesheet">
+        <script src="js/jquery-3.5.1.min.js"></script><script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="js/common.js"></script>
+        <script src="js/app_manual.js"></script>
+    </head>
+    <body>
+        <!--헤더-->
+        <div class="header_wrap">
+            <h1 class="logo">
+                <a href="main.html" class="a_link">
+                    <img src="images/logo.png" alt="로고 이미지" class="logo_img">
+                </a>
+            </h1>
+            <div class="header_right">
+                <ul class="manu_wrap">
+                    <li class="menu">
+                        <a href="company.html" class="in_manu">MIDASBOT</a>
+                        <ul class="inner_menu_wrap">
+                            <li class="inner_menu">
+                                <a href="company.html" class="in_menu2">회사소개</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu">
+                        <a href="midas.html" class="in_manu">PROGRAM</a>
+                        <ul class="inner_menu_wrap">
+                            <li class="inner_menu">
+                                <a href="midas.html" class="in_menu2">마이다스봇</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="manual.html" class="in_menu2">매뉴얼</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu">
+                        <a href="app.html" class="in_manu">APP</a>
+                        <ul class="inner_menu_wrap">
+                            <li class="inner_menu">
+                                <a href="app_Introduc.html" class="in_menu2">앱 소개</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="appManual.html" class="in_menu2">매뉴얼</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu menu4">
+                        <a href="notice.html" class="in_manu">NEWS</a>
+                        <ul class="inner_menu_wrap">
+                            <li class="inner_menu">
+                                <a href="notice.html" class="in_menu2">공지사항</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="news.html" class="in_menu2">거래소 소식</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu">
+                        <a href="member.html" class="in_manu">MEMBERSHIP</a>
+                        <ul class="inner_menu_wrap">
+                            <li class="inner_menu">
+                                <a href="member.html" class="in_menu2">이용권</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu">
+                        <a href="support.html" class="in_manu">SUPPORT</a>
+                        <ul class="inner_menu_wrap">
+                            <li class="inner_menu">
+                                <a href="support.html" class="in_menu2">지원센터</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="ask.html" class="in_menu2">자주묻는질문</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="inquiry.html" class="in_menu2">1:1문의</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="partner.html" class="in_menu2">제휴문의</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="login_box">
+                        <a href="login.html" class="login">Login</a>
+                        <button class="logout none">Logout</button>
+                        <ul class="inner_menu_wrap">
+                            <li class="inner_menu">
+                                <a href="login.html" class="in_menu2">로그인</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="join.html" class="in_menu2">회원가입</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="btn_search"></li>
+                </ul>
+                <div class="inner_bg"></div>
+                <button class="btn_m_search"></button>
+                <button class="btn_m_menu"></button>
+            </div>
+            
+            <!--모바일 메뉴 영역-->
+            <div class="m_menu_wrap">
+                <div class="m_menu_close"></div>
+                <ul class="m_menu_box">
+                    <li class="m_menu m_menu1">
+                        <sapn class="menu_txt">MIDASBOT</sapn>
+                        <ul class="m_inner">
+                            <li class="m_inner_menu">
+                                <a href="company.html" class="inner_txt">회사소개</a>
+                            </li>
+                        </ul>
+                        <em class="icon_plus"></em>
+                    </li>
+                    <li class="m_menu">
+                        <span class="menu_txt">PROGRAM</span>
+                        <ul class="m_inner">
+                            <li class="m_inner_menu">
+                                <a href="midas.html" class="inner_txt">마이다스봇</a>
+                            </li>
+                            <li class="m_inner_menu">
+                                <a href="manual.html" class="inner_txt">매뉴얼</a>
+                            </li>
+                        </ul>
+                        <em class="icon_plus normal"></em>
+                    </li>
+                    <li class="m_menu">
+                        <span class="menu_txt">APP</span>
+                        <ul class="m_inner">
+                            <li class="inner_menu">
+                                <a href="app_Introduc.html" class="in_menu2">앱 소개</a>
+                            </li>
+                            <li class="inner_menu">
+                                <a href="appManual.html" class="in_menu2">매뉴얼</a>
+                            </li>
+                        </ul>
+                        <em class="icon_plus normal"></em>
+                    </li>
+                    <li class="m_menu">
+                        <span class="menu_txt">NEWS</span>
+                        <ul class="m_inner">
+                            <li class="m_inner_menu">
+                                <a href="notice.html" class="inner_txt">공지사항</a>
+                            </li>
+                            <li class="m_inner_menu">
+                                <a href="news.html" class="inner_txt">거래소 소식</a>
+                            </li>
+                        </ul>
+                        <em class="icon_plus normal"></em>
+                    </li>
+                    <li class="m_menu">
+                        <span class="menu_txt">MEMBERSHIP</span>
+                        <ul class="m_inner">
+                            <li class="m_inner_menu">
+                                <a href="member.html" class="inner_txt">이용권</a>
+                            </li>
+                        </ul>
+                        <em class="icon_plus normal"></em>
+                    </li>
+                    <li class="m_menu m_menu6">
+                        <span class="menu_txt">SUPPORT</span>
+                        <ul class="m_inner">
+                            <li class="m_inner_menu">
+                                <a href="support.html" class="inner_txt">지원센터</a>
+                            </li>
+                            <li class="m_inner_menu">
+                                <a href="ask.html" class="inner_txt">자주묻는 질문</a>
+                            </li>
+                            <li class="m_inner_menu">
+                                <a href="inquiry.html" class="inner_txt">1:1문의</a>
+                            </li>
+                            <li class="m_inner_menu">
+                                <a href="partner.html" class="inner_txt">제휴문의</a>
+                            </li>
+                        </ul>
+                        <em class="icon_plus normal"></em>
+                    </li>
+                </ul>
+                <a href="login.html" class="btn_login">로그인</a>
+                <a href="join.html" class="btn_join">회원가입</a>
+            </div>
+            <div class="black"></div>
+            
+            <!--검색창 영역-->
+            <div class="search_box">
+                <div class="input_box">
+                    <div class="in_wrap">
+                        <input type="text" class="input_in" placeholder="검색어를 입력해주세요.">
+                        <div class="btn_s_box">
+                            <div class="s_img"></div>
+                        </div>
+                    </div>
+                    <button class="btn_close"></button>
+                </div>
+                <div class="s_txt_box">
+                    <p class="tel">
+                        Tel : 1800-7166<br>
+                        Fax : 0504-006-0213
+                    </p>
+                    <h3 class="time_txt">업무시간</h3>
+                    <p class="time">
+                        월-금 : 오전 10시-오후 6시<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        (토/일/공휴일 : 휴무)
+                    </p>
+                    <p class="email">E-mail : info@mibot365.com</p>
+                </div>
+            </div>
+        </div>
+        
+        <!--매뉴얼 영역-->
+        <div class="midas_visual visual_com">
+            <div class="visual_img"></div>
+            <p class="visual_txt">APP</p>
+        </div>
+        <div class="nav_wrap">
+            <div class="nav_box">
+                <a href="main.html" class="home_icon">
+                    <em class="home"></em>
+                </a>
+                <div class="nav_txt">
+                    <a href="midas.html" class="main_nav">APP</a>
+                    <em class="nav_arrow"></em>
+                    <span class="sub_nav noto">매뉴얼</span>
+                </div>
+            </div>
+        </div>
+        <div class="manual_wrap">
+            <p class="dash_txt mont">
+                <em class="dash"></em>
+                MIDASBOT <span class="color_ch">매뉴얼</span>
+            </p>
+            
+            <ul class="app_manual_wrap">
+                <li class="each_manual_list">
+                    <div class="manual_name noto on">API Key 발급방법</div>
+                    <ul class="inner_manual">
+                        <li class="inner_manual_list">
+                            <p class="manaul_title noto">업비트 Open API 등록</p>
+                            <div class="app_manual_img">
+                                <img src="images/app_m_01.jpg" alt="1. https://upbit.com/home 업비트 홈페이지 접속 그리고 2. 로그인 - QR코드 로그인 (업비트 APP 다운로드)">
+                            </div>
+                            <p class="noto described">
+                                1. https://upbit.com/home 업비트 홈페이지 접속<br/>2. 로그인 - QR코드 로그인 (업비트 APP 다운로드)
+                            </p>
+                        </li>
+                        <li class="inner_manual_list">
+                            <div class="app_manual_img">
+                                <img src="images/app_m_02.jpg" alt="3. 고객센터 - Open API 안내 - Open API 사용하기">
+                            </div>
+                            <p class="noto described">
+                                3. 고객센터 - Open API 안내 - Open API 사용하기
+                            </p>
+                        </li>
+                        <li class="inner_manual_list">
+                            <div class="app_manual_img">
+                                <img src="images/app_m_03.jpg" alt="4. 자산조회 / 주문조회 / 주문하기 5. IP 주소 등록 - IP 주소 입력(고정IP입력: 15.164.150.226) - Open API Key 발급받기">
+                            </div>
+                            <p class="noto described">
+                                4. 자산조회 / 주문조회 / 주문하기<br/>5. IP 주소 등록 - IP 주소 입력(고정IP입력: 15.164.150.226) - Open API Key 발급받기 
+                            </p>
+                        </li>
+                        <li class="inner_manual_list">
+                            <div class="app_manual_img">
+                                <img src="images/app_m_04.jpg" alt="6. 네이버 or 카카오페이 인증하기">
+                            </div>
+                            <p class="noto described">
+                                6. 네이버 or 카카오페이 인증하기
+                            </p>
+                        </li>
+                        <li class="inner_manual_list">
+                            <div class="app_manual_img">
+                                <img src="images/app_m_05.jpg" alt="7. Open API Key 발급완료">
+                            </div>
+                            <p class="noto described">
+                                7. Open API Key 발급완료
+                            </p>
+                            <div class="caution_txt noto">
+                                <span>※ 주의사항 : 발급된 Access key 와 Secret key는 최초 1회를 제외하고, 추가적인 확인이 어렵습니다. </span>
+                                <span class="block">안전한 곳에 별도의 저장을 통해 보관하여야 합니다.</span>
+                            </div>
+                        </li>
+                        <li class="inner_manual_list">
+                            <div class="border_dash"></div>
+                            <p class="manaul_title noto">마이다스봇 API KEY 등록</p>
+                            <div class="app_manual_img img2">
+                                <img src="images/app_m_06.jpg" alt="1. 마이다스봇 어플 접속 후 로그인">
+                                <img src="images/app_m_06-1.jpg" alt="2. 내정보 - API Key 등록">
+                            </div>
+                            <p class="noto described">
+                                1. 마이다스봇 어플 접속 후 로그인<br/>2. 내정보 - API Key 등록
+                            </p>
+                        </li>
+                    </ul>
+                </li>
+                <li class="each_manual_list">
+                    <div class="manual_name noto">자동매매 시작방법</div>
+                    <ul class="inner_manual" style="display: none;">
+                        <li class="inner_manual_list">
+                            <p class="manaul_title noto">마이다스봇 API KEY 등록</p>
+                            <div class="app_manual_img img3">
+                                <img src="images/app_m_07.jpg" alt="1. 하단 자동매매 버튼 클릭  -  타입선택(공격형/방어형) 후 자동매매 START">
+                                <img src="images/app_m_07-1.jpg" alt="로딩화면">
+                                <img src="images/app_m_07-2.jpg" alt="2. 자동으로 코인을 매수합니다.">
+                            </div>
+                            <p class="noto described">
+                                1. 하단 자동매매 버튼 클릭  -  타입선택(공격형/방어형) 후 자동매매 START<br/>2. 자동으로 코인을 매수합니다.
+                            </p>
+                        </li>
+                    </ul>
+                </li>
+                <li class="each_manual_list">
+                    <div class="manual_name noto">자동매매 변경방법</div>
+                    <ul class="inner_manual" style="display: none;">
+                        <li class="inner_manual_list">
+                            <p class="manaul_title noto">자동매매 타입/시드머니 변경방법</p>
+                            <div class="app_manual_img img3">
+                                <img src="images/app_m_08.jpg" alt="1. 하단 자동매매 버튼 클릭 ">
+                                <img src="images/app_m_08-1.jpg" alt="공격형 타입과 방어형 타입 두가지">
+                                <img src="images/app_m_08-2.jpg" alt="2. 자동매매 타입 [변경]  -  시드금액 [변경]">
+                            </div>
+                            <p class="noto described">
+                                1. 하단 자동매매 버튼 클릭<br/>2. 자동매매 타입 [변경]  -  시드금액 [변경]
+                            </p>
+                        </li>
+                    </ul>
+                </li>
+                <li class="each_manual_list">
+                    <div class="manual_name noto">수익률 확인방법</div>
+                    <ul class="inner_manual" style="display: none;">
+                        <li class="inner_manual_list">
+                            <p class="manaul_title noto">수익률 확인</p>
+                            <div class="app_manual_img img2">
+                                <img src="images/app_m_09.jpg" alt="수익률 확인 : [메인]에서 거래내역 아이콘 클릭  >  주문/완료/합계 내역">
+                                <img src="images/app_m_09-1.jpg" alt="누적 수익률 확인 : 하단의 [내정보] 아이콘 클릭  >  하단에 위치한 손익현황">
+                            </div>
+                            <p class="noto described">
+                                수익률 확인 : [메인]에서 거래내역 아이콘 클릭  >  주문/완료/합계 내역<br/>누적 수익률 확인 : 하단의 [내정보] 아이콘 클릭  >  하단에 위치한 손익현황
+                            </p>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+
+
+            
+        </div>
+        
+        
+        <!--푸터-->
+        <div class="footer_wrap">
+            <div class="footer_logo"></div>
+            <div class="footer_txt">
+                <p class="noto fo_left_txt">
+                    <span class="fo_b">(주)미다스앤 사업자등록번호 : 614-81-06817</span>
+                    <em class="fo_line fo_line1 normal">|</em>
+                    대표 : 박민주
+                    <em class="fo_line normal">|</em>
+                    개인정보관리책임자 : 박민주
+                    <br>
+                    (우.16565) 경기도 수원시 권선구 경수대로369번길 20,2층 <span class="fo_b">(권선동,연안빌딩)</span>
+                    <br>
+                    &copy; MIDASBOT All Rights Reserved.
+                </p>
+                <p class="noto fo_right_txt">
+                    <a href="personal.html" class="a_link">개인정보처리방침</a>&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<a href="terms.html" class="a_link">이용약관</a> <br>
+                    고객센터 info@mibot365.com<br>
+                    제휴문의 biz@mibot365.com
+                </p>
+            </div>
+        </div>
+        
+        <!--기타-->
+        <div class="start_box">
+            <div class="start">
+                <img src="images/play.png" alt="재생버튼 이미지" class="start_img">
+                <span class="start_txt">START</span>
+            </div>
+            <a href="management.html" class="myPage">
+                <span class="circle">
+                    <small class="c_inner c_inner1">MY </small>
+                    <small class="c_inner">Page</small>
+                </span>
+            </a>
+        </div>
+        <div class="white"></div>
+        <div class="quick">
+            <div class="quick_arrow"></div>
+            <p class="quick_txt noto">TOP</p>
+        </div>
+    </body>
+</html>

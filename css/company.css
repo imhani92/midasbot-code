@@ -1,0 +1,360 @@
+/*섹션1*/
+.company_visual > .visual_img {
+    background: url(../images/company_visual.png) no-repeat 50% / cover;
+}
+.company_wrap {
+    padding: 113px 0 0;
+    transition: .3s;
+}
+.comp_sec01 {
+    text-align: center;
+    font-size: 18px;
+}
+.comp_logo {
+    background: url(../images/company_logo.png) no-repeat 50% / cover;
+    width: 207px;
+    height: 96px;
+    transition: .3s;
+    margin: 0 auto;
+}
+.comp_main_txt {
+    color: #999;
+    line-height: 32px;
+    letter-spacing: -0.030em;
+    margin-top: 47px;
+    transition: .3s;
+}
+.signature {
+    font-weight: 500;
+    margin-top: 36px;
+}
+.signature_img {
+    display: inline-block;
+    background: url(../images/signature.png) no-repeat 50% / cover;
+    width: 125px;
+    height: 39px;
+    position: relative;
+    top: 10px;
+}
+
+/*섹션2*/
+.comp_sec02 {
+    width: 100%;
+    background: #fafbfc;
+    padding: 100px 0 84px;
+    margin-top: 135px;
+}
+.point_main_txt {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.040em;
+}
+.ch_color {
+    color: #004bad;
+}
+.point_sub_txt {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 32px;
+    letter-spacing: -0.030em;
+    color: #5d5d5e;
+    margin-top: 30px;
+}
+.comp_circle {
+    width: 361px;
+    height: 361px;
+    border: 1px solid #004bad;
+    border-radius: 50%; 
+    margin: 81px auto 0;
+    position: relative;
+    transition: .3s;
+}
+.inner_circle {
+    display: block;
+    background: url(../images/point_img.png) no-repeat 50% / cover;
+    width: 261px;
+    height: 261px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.point_icon {
+    position: absolute;
+}
+.point_txt {
+    position: relative;
+    bottom: 20px;
+    right: 22px;
+    font-size: 18px;
+    font-weight: 500;
+}
+.point_icon04 > .point_txt,
+.point_icon05 > .point_txt, 
+.point_icon06 > .point_txt {
+    right: 0;
+    left: 22px;
+}
+.point_img {
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.13);
+    border-radius: 50%;
+}
+.point_icon01 {
+    left: -167px;
+    top: 50px;
+}
+.point_icon02 {
+    left: -288px;
+    top: 152px;
+}
+.point_icon03 {
+    left: -251px;
+    bottom: 41px;
+}
+.point_icon04, .point_icon05, .point_icon06 {
+    width: 120%;
+}
+.point_icon04 {
+    left: 300px;
+    top: 50px;
+}
+.point_icon05 {
+    left: 334px;
+    top: 152px;
+}
+.point_icon06 {
+    left: 295px;
+    bottom: 41px;
+}
+.point_b_txt {
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 32px;
+}
+.point_arrow {
+    display: block;
+    background: url(../images/point_arrow.png) no-repeat 50% / cover;
+    width: 418px;
+    height: 21px;
+    position: relative;
+    left: 51%;
+    transform: translateX(-50%);
+}
+.comp_m_circle {
+    margin-top: 75px;
+    display: none;
+}
+.point_icon_box ~ .point_icon_box {
+    margin-top: 16px;
+}
+.m_point_icon {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.7);
+}
+.m_point_icon > .m_icon_img {
+    width: 100%;
+    height: 100%;
+}
+.m_cir_txt {
+    font-size: 18px;
+    position: relative;
+    bottom: 11px;
+    left: 6px;
+    font-weight: 500;
+}
+
+/*섹션3*/
+.comp_sec03 {
+    margin-top: 123px;
+}
+.mission_wrap {
+    background: url(../images/mission.png) no-repeat 50% / cover;
+    width: 1093px;
+    height: 631px;
+    margin-top: 37px;
+    position: relative;
+    transition: .3s;
+}
+.mission_box {
+    font-size: 18px;
+    position: absolute;
+    left: 30px;
+    transition: .3s;
+}
+.mission_01 {
+    top: 40px;
+}
+.mission_02 {
+    top: 153px;
+}
+.mission_03 {
+    top: 266px;
+}
+.mission_title {
+    color: #004bad;
+    font-weight: 600;
+    letter-spacing: 0.040em;
+}
+mission_txt {
+    font-weight: 500;
+}
+
+
+
+
+@media screen and (max-width:1200px) {
+    .com_width {
+        width: 90%;
+    }
+    /*섹션2*/
+    .point_icon {
+        display: none;
+    }
+    .comp_circle {
+        background: url(../images/m_point_img.png) no-repeat 50% / cover;
+        width: 449px;
+        height: 372px;
+        border: none;
+    }
+    .inner_circle {
+        display: none;
+    }
+    .comp_m_circle {
+        display: block;
+    }
+}
+
+@media screen and (max-width:900px) {
+    .txt_b, .mi_b {
+        display: block;
+    }
+    .none {
+        display: none;
+    }
+    
+    /*섹션3*/
+    .mission_wrap {
+        background: url(../images/m_mission.png) no-repeat 50% / cover;
+        width: 700px;
+        height: 663px;
+        margin-left: -39px;
+    }
+    .point_main_txt {
+        margin-left: -11px;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .company_wrap {
+        padding: 38px 0 0;
+    }
+    .comp_sec01 {
+        font-size: 11px;
+    }
+    .comp_logo {
+        width: 103px;
+        height: 48px;
+    }
+    .comp_main_txt {
+        margin-top: 22px;
+        line-height: 18px;
+    }
+    .signature {
+        margin-top: 15px;
+    }
+    .signature_img {
+        top: 8px;
+        width: 81px;
+        height: 25px;
+    }
+    
+    /*섹션2*/
+    .comp_sec02 {
+        padding: 42px 0 30px;
+        margin-top: 27px;
+    }
+    .point_main_txt {
+        font-size: 16px;
+    }
+    .point_sub_txt {
+        font-size: 11px;
+        line-height: 18px;
+        margin-top: 6px;
+        margin-left: 10px;
+    }
+    .ch_color {
+        margin-left: 10px;
+    }
+    .comp_circle {
+        width: 274px;
+        height: 226px;
+        margin-top: 32px;
+    }
+    .point_b_txt {
+        font-size: 13px;
+        margin-top: 22px;
+    }
+    .point_arrow {
+        width: 300px;
+        height: 15px;
+    }
+    .comp_m_circle {
+        margin: 30px 0 0 29px;
+    }
+    .m_point_icon {
+        width: 34px;
+        height: 34px;
+    }
+    .m_cir_txt {
+        font-size: 13px;
+        bottom: 10px;
+        left: 8px;
+    }
+    
+    /*섹션3*/
+    .comp_sec03 {
+        margin-top: 30px;
+    }
+    .point_main_txt {
+        margin-left: 0;
+    }
+    .comp_sec03 > .point_main_txt > .ch_color {
+        margin-left: 0;
+    }
+    .mission_wrap {
+        width: 351px;
+        height: 331px;
+        margin: 130px 0 0 -24px;
+    }
+    .mission_title {
+        font-size: 13px;
+        letter-spacing: 0.020em;
+    }
+    .mission_box {
+        font-size: 11px;
+    }
+    .mission_01 {
+        top: -93px;
+    }
+    .mission_02 {
+        top: -22px;
+    }
+    .mission_03 {
+        top: 49px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,183 @@
+.visual_img {
+    background: url(../images/member_visual.png) no-repeat 50% / cover;
+}
+.member_box {
+    height: 467px;
+    padding: 75px 78px 81px;
+    border: 1px solid #dfdfdf;
+    box-sizing: border-box;
+    border-radius: 24px;
+    margin-top: 36px;
+    transition: .3s;
+    position: relative;
+    overflow: hidden;
+}
+.member_title {
+    font-size: 18px;
+    font-weight: 700;
+}
+.member_sub {
+    display: inline-block;
+    font-size: 16px;
+    padding: 0 20px;
+    height: 34px;
+    line-height: 34px;
+    border-radius: 17px;
+    background: #f7f9fa;
+    margin-top: 20px;
+}
+.member_sub ~ .member_sub {
+    margin-left: 3px;
+}
+.member_txt {
+    color: #5f5f60;
+    font-size: 16px;
+    line-height: 30px;
+    margin-top: 30px;
+}
+.member_img {
+    position: absolute;
+    right: 79px;
+    bottom: 20px;
+    background: url(../images/member_img.png) no-repeat 50% / cover;
+    width: 472px;
+    height: 445px;
+    z-index: -1;
+}
+.btn_charging {
+    display: block;
+    width: 217px;
+    height: 64px;
+    background: #004bad;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    line-height: 64px;
+    border-radius: 32px;
+    box-shadow: 5px 6px 5px 0px rgba(0, 0, 0, 0.1);
+    margin-top: 65px;
+}
+.ann_txt,
+.ann_txt2 {
+    margin-left: 37px;
+}
+.ann_txt {
+    font-size: 18px;
+    margin-top: 40px;
+}
+.warning_icon {
+    display: inline-block;
+    background: url(../images/warning_icon.png) no-repeat 50% / cover;
+    width: 22px;
+    height: 27px;
+    position: relative;
+    top: 6px;
+}
+.ann_txt2 {
+    font-size: 16px;
+    line-height: 30px;
+    margin-top: 24px;
+}
+
+
+
+
+
+
+
+@media screen and (max-width:1000px) {
+    .member_box {
+        height: 667px;
+    }
+    .member_img {
+        width: 372px;
+        height: 351px;
+    }
+}
+
+
+@media screen and (max-width:700px) {
+    .member_box {
+        padding: 45px 38px 51px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .member_box {
+        height: 440px;
+        padding: 17px 16px 37px;
+        margin-top: 16px;
+    }
+    .member_title {
+        font-size: 16px;
+    }
+    .member_sub {
+        padding: 0 8px;
+        font-size: 11px;
+        height: 20px;
+        line-height: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+    .member_txt {
+        font-size: 12px;
+        line-height: 19px;
+        margin-top: 20px;
+    }
+    .txt_b {
+        display: block;
+    }
+    .member_img {
+        width: 236px;
+        height: 223px;
+        right: 23px;
+        bottom: 82px;
+    }
+    .btn_charging {
+        width: 190px;
+        height: 47px;
+        font-size: 13px;
+        line-height: 47px;
+        border-radius: 23px;
+        box-shadow: 5px 6px 5px 0px rgba(0, 0, 0, 0.1);
+        margin: 207px auto 0;
+    }
+    .ann_txt,
+    .ann_txt2 {
+        margin-left: 12px;
+    }
+    .ann_txt {
+        font-size: 12px;
+        margin-top: 20px;
+    }
+    .warning_icon {
+        width: 14px;
+        height: 16px;
+        top: 3px;
+    }
+    .ann_txt2 {
+        font-size: 12px;
+        line-height: 16px;
+        margin-top: 11px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

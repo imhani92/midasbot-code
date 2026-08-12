@@ -1,0 +1,356 @@
+.join_wrap {
+    width: 434px;
+    margin: 0 auto;
+    padding: 211px 0 130px;
+}
+.join_title {
+    font-size: 24px;
+    font-weight: 700;
+}
+.join_list_box {
+    width: 100%;
+    border-top: 2px solid #121214;
+    border-bottom: 1px solid #121214;
+    padding: 32px 0 59px;
+    margin-top: 36px;
+}
+.join_list {
+    position: relative;
+}
+.join_list ~ .join_list {
+    margin-top: 62px;
+}
+.in_join_list {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.j_input_title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-left: 20px;
+}
+.j_input {
+    width: 100%;
+    padding: 16px 20px;
+    box-sizing: border-box;
+    margin-top: 12px;
+    border-bottom: 1px solid #dedede;
+    font-size: 16px;
+}
+.j_input:focus {
+    border-bottom: 1px solid #121214;
+}
+.j_input.e_input {
+    padding: 16px 154px 16px 20px;
+}
+.j_input::placeholder {
+    color: #999;
+}
+.j_btn {
+    position: absolute;
+    right: 32px;
+    bottom: 9px;
+    width: 111px;
+    height: 41px;
+    background: #f0f6fa;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.check_txt {
+    font-size: 16px;
+    font-weight: 500;
+    color: #004bad;
+    position: absolute;
+    bottom: -30px;
+    left: 18px;
+}
+.impo_txt {
+    display: none;
+}
+/*.input_gender {
+    -webkit-appearance: radio;
+   -webkit-border-radius: 50%;
+    border: 1px solid #dedede;
+}*/
+.list_gen {
+    border-bottom: 1px solid #dedede;
+    padding-bottom: 10px;
+}
+.gender_box {
+    margin: 28px 0 0 16px;
+}
+.gen_label ~ .gen_label {
+    margin-left: 30px;
+}
+.input_gender {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #dedede;
+    border-radius: 50%;
+    position: relative;
+    top: 4px;
+    margin-right: 4px;
+}
+.input_gender:after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #dedede;
+}
+.input_gender.gender_ch {
+    border: 1px solid #004bad;
+}
+.input_gender.gender_ch:after {
+    background: #004bad;
+}
+.agree_wrap {
+    margin-top: 35px;
+}
+.all_agree {
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 0 0 20px 20px;
+}
+.agree_chk {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #727272;
+    position: relative;
+    top: 5px;
+    margin-right: 7px;
+}
+.each_agree > .agree_chk {
+    width: 14px;
+    height: 14px;
+    top: 3px;
+}
+.agree_chk:after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: 0;
+    background: url(../images/login_check.png) no-repeat 50% / cover;
+    width: 23px;
+    height: 18px;
+    display: none;
+}
+.all_agree.chk .agree_chk:after {
+    display: block;
+}
+.each_agree {
+    margin-left: 50px;
+    cursor: pointer;
+    position: relative;
+    font-size: 16px;
+}
+.each_agree.chk > .agree_chk {
+    background: #aeaeae;
+}
+.agree_chk.on {
+    background: #aeaeae;
+}
+.agree_arrow {
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: url(../images/agree_arrow.png) no-repeat 50% / cover;
+    width: 7px;
+    height: 12px;
+}
+.join_btn {
+    width: 100%;
+    height: 64px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    background: #121214;
+    cursor: pointer;
+    margin-top: 53px;
+    transition: .3s;
+}
+
+/*모달 영역*/
+.terms_modal {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    width: 549px;
+    box-sizing: border-box;
+    transform: translate(-50%, -50%);
+    padding: 35px 35px 60px;
+    background: rgba(255,255,255,.96);
+    box-shadow: 1px 2px 32px 0px rgba(0, 0, 0, 0.25);
+    z-index: 1;
+    display: none;
+}
+.terms_modal.show {
+    display: block;
+}
+.terms_title {
+    font-weight: 700;
+    font-size: 26px;
+    margin-left: 22px;
+}
+.terms_close {
+    position: absolute;
+    right: 31px;
+    top: 42px;
+    background: url(../images/PW_close.png) no-repeat 50% / cover;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+.terms_txt_box {
+    width: 100%;
+    height: 285px;
+    border: 1px solid #edece9;
+    margin-top: 20px;
+    padding: 19px 21px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+.terms_txt {
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: -0.030em;
+}
+.terms_ok {
+    color: #fff;
+    font-weight: 700;
+    width: 217px;
+    height: 64px;
+    display: block;
+    margin: 20px auto 0;
+    border-radius: 32px;
+    background: #121214;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 5px 6px 5px 0px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+@media screen and (max-width:600px) {
+    .terms_modal {
+        width: 90%;
+        padding: 18px 19px 35px;
+        box-shadow: .5px 1px 16px 0px rgb(0 0 0 / 12%)
+    }
+    .terms_title {
+        font-size: 15px;
+        margin-left: 14px;
+    }
+    .terms_close {
+        width: 21px;
+        height: 21px;
+        top: 19px;
+        right: 19px;
+    }
+    .terms_txt_box {
+        margin-top: 13px;
+        padding: 10px 12px;
+    }
+    .terms_txt {
+        font-size: 12px;
+        line-height: 19px;
+    }
+    .terms_ok {
+        width: 190px;
+        height: 47px;
+        font-size: 13px;
+        margin-top: 12px;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .join_wrap {
+        width: 90%;
+        padding: 100px 0 58px;
+    }
+    .join_list_box {
+        margin-top: 25px;
+        padding: 23px 0 43px;
+    }
+    .join_list ~ .join_list {
+        margin-top: 45px;
+    }
+    .j_input_title {
+        font-size: 14px;
+        margin-left: 14px;
+    }
+    .j_input {
+        font-size: 14px;
+        margin-top: 7px;
+        padding: 12px 14px;
+    }
+    .j_input.e_input {
+        padding: 12px 110px 12px 14px;
+    }
+    .j_btn {
+        width: 90px;
+        height: 33px;
+        font-size: 13px;
+        right: 4px;
+        bottom: 6px;
+    }
+    .check_txt {
+        font-size: 12px;
+        bottom: -23px;
+        left: 14px;
+    }
+    .gender_box {
+        margin: 12px 0 0 10px;
+    }
+    .agree_wrap {
+        margin-top: 24px;
+    }
+    .all_agree {
+        font-size: 14px;
+        margin: 0 0 8px 13px;
+    }
+    .agree_chk {
+        width: 15px;
+        height: 15px;
+        top: 3px;
+        margin-left: 2px;
+    }
+    .each_agree {
+        margin-left: 30px;
+        font-size: 12px;
+    }
+    .each_agree > .agree_chk {
+        top: 5px;
+        margin-right: 4px;
+    }
+    .agree_arrow {
+        width: 5px;
+        height: 8px;
+        right: 18px;
+    }
+    .join_btn {
+        height: 47px;
+        font-size: 13px;
+        margin-top: 40px;
+    }
+    .agree_chk:after {
+        width: 17px;
+        height: 13px;
+        bottom: 3px;
+        left: 1px;
+    }
+}

@@ -1,0 +1,36 @@
+.terms_visual {
+    height: 108px;
+}
+.terms_wrap {
+    padding: 130px 0;
+    transition: .3s;
+}
+.terms_title {
+    font-size: 24px;
+    font-weight: 700;
+}
+.terms_txt {
+    margin-top: 30px;
+    font-size: 16px;
+    line-height: 30px;
+}
+
+@media screen and (max-width:900px) {
+    .terms_visual {
+        height: 60px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .terms_wrap {
+        padding: 40px 0 58px;
+    }
+    .terms_title {
+        font-size: 20px;
+    }
+    .terms_txt {
+        margin-top: 20px;
+        font-size: 14px;
+        line-height: 26px;
+    }
+}

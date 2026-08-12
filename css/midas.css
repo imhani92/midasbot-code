@@ -1,0 +1,458 @@
+.visual_img {
+    background: url(../images/midas_visual.png) no-repeat 50% / cover;
+    transition: .3s;
+}
+.midas_wrap {
+    padding: 73px 0 131px;
+    box-sizing: border-box;
+    transition: .3s;
+}
+.dash_txt, .dash_sub_txt {
+    margin-left: 60px;
+}
+.midas_sec01_img {
+    margin: 80px auto 0;
+    width: 933px;
+    display: flex;
+}
+.tablet_img {
+    display: inline-block;
+    background: url(../images/tablet_img.png) no-repeat 50% / cover;
+    width: 526px;
+    height: 272px;
+    transition: .3s;
+}
+.midas_circle_wrap {
+    position: relative;
+}
+.midas_circle {
+    display: inline-block;
+    width: 216px;
+    height: 216px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    padding-top: 68px;
+    box-sizing: border-box;
+    line-height: 28px;
+}
+.midas_circle.circle01 {
+    background: rgba(0,89,203,.90);
+    left: 0;
+}
+.midas_circle.circle02 {
+    background: rgba(51,65,101,.90);
+    left: 201px;
+}
+
+/*섹션2*/
+.midas_sec02 {
+    margin-top: 126px;
+}
+.func_wrap {
+    width: 1089px;
+    margin: 0 auto;
+    /*overflow-x: auto;*/
+}
+.func_box {
+    width: 1089px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.func {
+    width: 341px;
+    height: 389px;
+    border: 1px solid #dfdfdf;
+    position: relative;
+    transition: .3s;
+}
+.func:hover {
+    box-shadow: 10px 12px 8px 0px rgba(0, 0, 0, 0.07);
+}
+.func_icon_box {
+    width: 80px;
+    height: 80px;
+    background: #fcfcfc;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 1px solid #dfdfdf;
+    border-radius: 50%;
+    overflow: auto;
+}
+.func_icon {
+    display: block;
+    width: 34px;
+    height: 35px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transition: .3s;
+}
+.func_icon01 {
+    background: url(../images/function_icon01.png) no-repeat 50% / cover;
+}
+.func_icon02 {
+    background: url(../images/function_icon02.png) no-repeat 50% / cover;
+}
+.func_icon03 {
+    background: url(../images/function_icon03.png) no-repeat 50% / cover;
+}
+.func:hover .func_icon01 {
+    background: url(../images/function_icon01_hover.png) no-repeat 50% / cover;
+}
+.func:hover .func_icon02 {
+    background: url(../images/function_icon02_hover.png) no-repeat 50% / cover;
+}
+.func:hover .func_icon03 {
+    background: url(../images/function_icon03_hover.png) no-repeat 50% / cover;
+}
+.func_txt_box {
+    width: 80%;
+    margin: 64px auto 0;
+    text-align: center;
+    color: #5f5f60;
+    transition: .3s;
+}
+.func:hover .func_txt_box {
+    color: #121214;
+}
+.func_title {
+    font-weight: 700;
+    font-size: 22px;
+    border-bottom: 1px solid #dfdfdf;
+    padding-bottom: 27px;
+}
+.func_list {
+    text-align: left;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: -0.040em;
+    margin: 33px 0 0 8px;
+    font-weight: 500;
+}
+
+/*섹션3*/
+.midas_sec03 {
+    margin-top: 133px;
+}
+.auto_wrap {
+    width: 646px;
+    height: 660px;
+    margin: 0 auto;
+    border-radius: 26px;
+    background: #fafafa;
+    margin-top: 57px;
+    position: relative;
+    transition: .3s;
+}
+.ipad_img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: url(../images/ipad_img.png) no-repeat 50% / cover;
+    width: 100%;
+    height: 483px;
+    transition: .3s;
+}
+.auto_img_box {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 606px;
+    height: 446px;
+    background: #161a1e;
+}
+.auto_img_box > .auto_img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.auto_txt_box {
+    width: 645px;
+    padding: 30px 78px 34px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+.auto_list {
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.auto_list ~ .auto_list {
+    margin-top: 7px;
+}
+.dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #dfdfdf;
+    position: relative;
+    bottom: 4px;
+}
+.auto_txt {
+    margin-left: 6px;
+}
+.auto_list.on .dot {
+    background: #004bad;
+}
+.dot.dot2 {
+    background: #004bad;
+}
+.auto_list.on .auto_txt {
+    color: #004bad;
+}
+.auto_txt_box {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+.auto_bottom {
+    width: 615px;
+    margin: 0 auto;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 45px;
+}
+.auto_com {
+    display: none;
+}
+.auto_com.auto_bottom01 {
+    display: block;
+}
+.auto_bottom > .dot {
+    background: #004bad;
+}
+.auto_bottom_txt {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 32px;
+    letter-spacing: -0.040em;
+    margin-top: 17px;
+}
+
+
+
+@media screen and (max-width:1200px) {
+    .midas_sec01,
+    .midas_sec02_txt,
+    .midas_sec03 {
+        width: 90%;
+    }
+    .midas_wrap {
+        width: 100%;
+    }
+    .midas_sec01_img {
+        flex-direction: column;
+        width: 100%;
+        height: 508px;
+        box-sizing: border-box;
+    }
+    .tablet_img {
+        margin: 0 auto;
+        position: relative;
+        left: -30px;
+    }
+    .midas_circle_wrap {
+        width: 413px;
+        margin: 0 auto;
+    }
+    
+    /*섹션2*/
+    .func_wrap {
+        width: 100%;
+        overflow: auto;
+    }
+    .func_box {
+        padding: 0 100px;
+    }
+}
+
+@media screen and (max-width:900px) {
+    .txt_b {
+        display: block;
+    }
+    .midas_sec01_img {
+        margin-top: 31px;
+    }
+
+    /*섹션3*/
+    .auto_wrap {
+        width: 478px;
+        height: 520px;
+        margin-top: 30px;
+    }
+    .ipad_img {
+        width: 100%;
+        height: 357px;
+    }
+    .auto_img_box {
+        width: 420px;
+        height: 300px;
+    }
+    .auto_txt_box {
+        width: 100%;
+        padding: 20px 58px 34px;
+    }
+    .auto_list {
+        font-size: 13px;
+    }
+    .dot {
+        bottom: 2px;
+    }
+    .none {
+        display: none;
+    }
+    .auto_bottom {
+        width: 450px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    /*섹션1*/
+    .tablet_img {
+        width: 280px;
+        height: 146px;
+    }
+    .dash_txt, .dash_sub_txt {
+        margin-left: 11px;
+    }
+    .dash_txt {
+        font-size: 16px;
+    }
+    
+    .dash_sub_txt {
+        font-size: 12px;
+        line-height: 19px;
+        margin: 6px 0 0 10px;
+    }
+    .midas_sec01_img  {
+        height: 326px;
+    }
+    .midas_circle_wrap {
+        left: 0;
+        width: 300px;
+    }
+    .midas_circle {
+        width: 160px;
+        height: 160px;
+        left: 0;
+        font-size: 13px;
+        line-height: 19px;
+        padding-top: 50px;
+    }
+    .midas_circle.circle02 {
+        left: 140px;
+    }
+    
+    /*섹션2*/
+    .midas_sec02 {
+        margin-top: 60px;
+    }
+    .func_box {
+        width: 794px;
+        padding: 0 40px;
+        margin-top: 60px;
+    }
+    .func {
+        width: 250px;
+        height: 290px;
+    }
+    .func_txt_box {
+        margin: 48px auto 0;
+    }
+    .func_icon_box {
+        width: 61px;
+        height: 61px;
+        top: -30px;
+    }
+    .func_icon {
+        width: 24px;
+        height: 25px;
+    }
+    .func_title {
+        font-size: 16px;
+        padding-bottom: 20px;
+    }
+    .func_list {
+        font-size: 13px;
+        line-height: 24px;
+        margin: 25px 0 0 5px;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .visual_img {
+        background: url(../images/m_midas_visual.png) no-repeat 50% / cover;
+    }
+    .midas_wrap {
+        padding: 40px 0 58px;
+    }
+    
+    /*섹션3*/
+    .auto_wrap {
+        width: 322px;
+        height: 381px;
+        margin-top: 15px;
+    }
+    .auto_img_box {
+        width: 322px;
+    }
+    .ipad_img {
+        width: 100%;
+        height: 241px;
+    }
+    .auto_img_box {
+        width: 303px;
+        height: 223px;
+    }
+    .auto_txt_box {
+        width: 100%;
+        padding: 23px 22px 21px;
+    }
+    .auto_list {
+        font-size: 12px;
+    }
+    .auto_bottom {
+        width: 300px;
+        margin-top: 20px;
+        font-size: 13px;
+    }
+    .auto_bottom_txt {
+        font-size: 12px;
+        line-height: 19px;
+        margin-top: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
